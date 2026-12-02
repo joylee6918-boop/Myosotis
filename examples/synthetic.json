@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "notice": "Entirely invented software-configuration example; not an anonymized conversation.",
+  "source_kind": "cove_sqlite",
+  "conversation_id": "synthetic-conversation-cache",
+  "episode_key": "synthetic-episode-cache",
+  "messages": [
+    {
+      "id": "synthetic-message-1",
+      "role": "user",
+      "at": "2000-01-01T09:00:00+00:00",
+      "text": "请将示例项目的缓存期限改为七天。"
+    },
+    {
+      "id": "synthetic-message-2",
+      "role": "assistant",
+      "at": "2000-01-01T09:01:00+00:00",
+      "text": "我会先核对示例配置。"
+    },
+    {
+      "id": "synthetic-message-3",
+      "role": "user",
+      "at": "2000-01-01T09:05:00+00:00",
+      "text": "示例配置已经调整，缓存期限确认是七天。"
+    }
+  ],
+  "historical_summary": {
+    "core_facts": ["用户确认示例缓存期限为七天。"],
+    "emotion_state": "原文未提供。",
+    "decisions": ["示例缓存期限采用七天。"],
+    "todos": ["历史计划：核对示例配置；后续用户已确认完成。"],
+    "keywords": ["缓存", "期限", "示例配置"],
+    "summary": "用户提出修改示例缓存期限，随后确认已经调整为七天；不能再把已完成核对当作当前待办。"
+  }
+}
