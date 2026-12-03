@@ -76,4 +76,8 @@ python3 -m unittest discover -s tests -v
 
 本仓库没有打包 canonical 导入器、完整摘要 worker、应用鉴权、MCP 注册、生产删除执行器或换窗调度器。DDL 是现状记录，不是通用迁移脚本。不要把空 schema 直接套到既有生产库，也不要用恒真 validator 接入真实聊天。
 
-公开可见性与开源许可是两件事；当前未另行授予开源许可证。
+## 许可
+
+本仓库以 [GNU Affero General Public License v3.0](LICENSE)（AGPL-3.0-or-later）发布。
+
+你可以学习、使用和修改这些代码；分发修改版，或把修改版作为网络服务提供给他人使用时，须以同一许可公开对应源码并保留原作者署名。
