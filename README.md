@@ -78,6 +78,10 @@ python3 -m unittest discover -s tests -v
 
 ## 许可
 
-本仓库以 [GNU Affero General Public License v3.0](LICENSE)（AGPL-3.0-or-later）发布。
+自 2026-12-04 本次发布起，Myosotis 自有代码、文档、schema 和示例以 [PolyForm Noncommercial 1.0.0](LICENSE) 提供，Copyright (c) 2026 joylee6918-boop。
 
-你可以学习、使用和修改这些代码；分发修改版，或把修改版作为网络服务提供给他人使用时，须以同一许可公开对应源码并保留原作者署名。
+**允许许可规定的非商业用途；商业使用须事先取得维护者的明确书面授权。** 个人学习、自用、非商业修改与分享等允许范围以许可证原文为准。商用许可申请可通过本仓库 Issue 联系；提出申请、源码公开可见或未获回复均不构成授权。
+
+这是非商业的源码可用项目，不是允许自由商用的 OSI 开源许可，也不自动要求所有修改公开。第三方项目（包括 Ombre Brain）保留各自的许可；本仓库不能代其作者授予权利。完整范围见 [COPYING.md](COPYING.md)。
+
+**历史授权边界：** 旧版本曾以 AGPL-3.0-or-later 发布；已授出的旧版权利不因本次换证撤销，已经按 AGPL 发布的相同代码仍可按原许可使用（包括商用，但须满足 AGPL 条件）。新许可不能追溯限制旧版或抹去旧版许可。
